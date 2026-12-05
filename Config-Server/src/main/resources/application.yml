@@ -8,5 +8,16 @@ spring:
           search-locations: classpath:/configurations
   profiles:
     active: native
-server:
-  port: ${server.port}
+  boot:
+    admin:
+      client:
+        url: http://localhost:${admin.server.port}/
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always

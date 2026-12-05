@@ -1,4 +1,5 @@
-FROM openjdk:17
+FROM amazoncorretto:17
+
 WORKDIR /app
 
 COPY target/Product-0.0.1-SNAPSHOT.jar /app/product.jar
